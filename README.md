@@ -1,4 +1,3 @@
-cat <<'EOF' > README.md
 # Jeu d'aventure en Java (POO)
 
 Projet universitaire réalisé en binôme en Licence Informatique (UE INFO2A, 2025).
